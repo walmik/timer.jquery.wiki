@@ -1,1 +1,1 @@
-[Plugin Demo](http://walmik.info/demos/jquery-timer/)
+[Plugin Demo](http://jquerytimer.com)
